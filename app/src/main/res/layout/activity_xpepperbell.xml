@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:orientation="vertical"
+            android:background="@color/green"
+            >
+            <TextView
+                android:id="@+id/textview_login_head"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:layout_marginTop="30dp"
+                android:text="Predict plant Disease!"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Headline">
+            </TextView>
+
+            <TextView
+                android:id="@+id/textview_login_instruction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:text="Upload the image"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Menu">
+            </TextView>
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-130dp"
+            android:layout_marginLeft="45dp"
+            android:layout_marginRight="45dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/imageView_profile_dp"
+                android:layout_width="250dp"
+                android:layout_height="250dp"
+                android:layout_alignParentTop="true"
+                android:layout_centerInParent="true"
+                android:layout_marginStart="5sp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="5sp"
+                android:layout_marginBottom="5sp"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:src="@drawable/pepperbell"
+                app:shapeAppearanceOverlay="@style/roundimageview">
+
+            </com.google.android.material.imageview.ShapeableImageView>
+
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="15dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/border"
+            android:backgroundTint="@color/lightgrey"
+            android:padding="2dp">
+
+            <TextView
+                android:paddingTop="10dp"
+                android:visibility="gone"
+                android:paddingLeft="25dp"
+                android:id="@+id/confidence_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:text="With high confidence it is predicting : "/>
+            <TextView
+                android:paddingTop="10dp"
+                android:textColor="@color/black"
+                android:id="@+id/result"
+                android:layout_below="@+id/confidence_text"
+                android:layout_centerHorizontal="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scan plant leaves to know about plant health"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textAlignment="center"
+                android:paddingBottom="30dp"
+                />
+
+
+
+            <!--
+                <ImageView
+                    android:padding="8dp"
+                    android:id="@+id/image2"
+                    android:layout_width="80sp"
+                    android:layout_height="80sp"
+                    android:src="@drawable/photo"
+                    android:layout_alignParentStart="true"
+                    android:layout_below="@id/result"
+                    />
+
+                <Button
+                    android:id="@+id/button"
+                    android:layout_width="299dp"
+                    android:layout_height="71dp"
+                    android:layout_below="@+id/result"
+                    android:layout_centerInParent="true"
+                    android:layout_marginLeft="31dp"
+                    android:layout_toRightOf="@id/image2"
+                    android:text="Camera"
+                    android:textAllCaps="false"
+                    android:textSize="21sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:padding="8dp"
+                    android:id="@+id/gallery"
+                    android:layout_width="80sp"
+                    android:layout_height="80sp"
+                    android:src="@drawable/gallery"
+                    android:layout_alignParentStart="true"
+                    android:layout_below="@id/image2"
+
+                    />
+
+                <Button
+                    android:id="@+id/button2"
+                    android:layout_width="298dp"
+                    android:layout_height="82dp"
+                    android:layout_below="@id/button"
+                    android:layout_centerInParent="true"
+                    android:layout_marginLeft="33dp"
+                    android:layout_toRightOf="@+id/gallery"
+                    android:text="Launch Gallery"
+                    android:textAllCaps="false"
+                    android:textSize="21sp"
+                    android:textStyle="bold" />
+
+              >-->
+
+            <!--   <TextView
+                   android:id="@+id/result22"
+                   android:textAlignment="center"
+                   android:layout_below="@+id/imageView"
+
+                   android:layout_centerHorizontal="true"
+                   android:layout_width="wrap_content"
+                   android:layout_height="wrap_content"
+                   android:text=""
+                   android:textColor="#C30000"
+                   android:textStyle="bold"
+                   android:textSize="27sp"
+                   />-->
+
+
+
+            <GridLayout
+                android:layout_below="@+id/result"
+                android:id="@+id/gridlayout3"
+                android:layout_centerHorizontal="true"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:rowCount="1"
+                android:columnCount="3"
+
+                >
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/c1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_row="0"
+                    android:layout_column="0"
+                    android:layout_gravity="fill"
+                    android:layout_rowWeight="1"
+                    android:layout_columnWeight="1"
+                    app:cardCornerRadius="10dp"
+                    app:cardElevation="5dp"
+                    android:backgroundTint="@color/darkgrey"
+                    android:layout_margin="8dp"
+                    >
+
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_gravity="center_horizontal|center_vertical"
+                        >
+
+                        <ImageView
+                            android:padding="2dp"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:src="@drawable/photo" />
+                        <TextView
+                            android:maxLines="1"
+                            android:maxWidth="100sp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textSize="18sp"
+                            android:text="Lauch"
+                            android:textStyle="bold"
+                            android:textAlignment="center"/>
+                        <TextView
+                            android:maxLines="1"
+                            android:maxWidth="100sp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="camera"
+                            android:textStyle="bold"
+                            android:textSize="18sp"
+                            android:textAlignment="center"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/c2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_row="0"
+                    android:layout_column="1"
+                    android:layout_gravity="fill"
+                    android:layout_rowWeight="1"
+                    android:layout_columnWeight="1"
+                    android:backgroundTint="@color/darkgrey"
+                    app:cardCornerRadius="10dp"
+                    app:cardElevation="5dp"
+                    android:layout_margin="8dp"
+                    >
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_gravity="center_horizontal|center_vertical"
+                        >
+
+                        <ImageView
+                            android:padding="2dp"
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:src="@drawable/gallery" />
+                        <TextView
+                            android:maxLines="1"
+
+                            android:layout_width="wrap_content"
+                            android:maxWidth="100sp"
+                            android:layout_height="wrap_content"
+                            android:textSize="18sp"
+                            android:text="From"
+                            android:textStyle="bold"
+                            android:textAlignment="center"/>
+                        <TextView
+                            android:maxLines="1"
+
+                            android:maxWidth="100sp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="gallery"
+                            android:textStyle="bold"
+                            android:textSize="18sp"
+                            android:textAlignment="center"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+                <androidx.cardview.widget.CardView
+
+                    android:id="@+id/c3"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_row="0"
+                    android:layout_column="2"
+                    android:layout_gravity="fill"
+                    android:layout_rowWeight="1"
+                    android:layout_columnWeight="1"
+                    android:backgroundTint="@color/darkgrey"
+                    app:cardCornerRadius="10dp"
+                    app:cardElevation="5dp"
+                    android:layout_margin="8dp"
+                    >
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:layout_gravity="center_horizontal|center_vertical"
+                        >
+
+                        <ImageView
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:src="@drawable/teacher" />
+                        <TextView
+                            android:maxLines="1"
+                            android:maxWidth="100sp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Disease"
+                            android:textStyle="bold"
+                            android:textSize="18sp"
+                            android:textAlignment="center"/>
+                        <TextView
+                            android:maxLines="1"
+
+                            android:maxWidth="100sp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="solution"
+                            android:textStyle="bold"
+                            android:textSize="18sp"
+                            android:textAlignment="center"/>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+            </GridLayout>
+            <TextView
+                android:layout_marginTop="20dp"
+                android:layout_below="@id/gridlayout3"
+                android:layout_centerHorizontal="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:text="only use plant Image from same family for precise results."
+                >
+
+            </TextView>
+
+
+        </RelativeLayout>
+
+    </LinearLayout>
+</ScrollView>
