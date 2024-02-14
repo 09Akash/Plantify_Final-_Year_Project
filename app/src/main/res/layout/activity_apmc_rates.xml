@@ -1,0 +1,231 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".apmc_rates">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:orientation="vertical"
+            android:background="@color/green">
+
+            <TextView
+                android:id="@+id/textview_login_head"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:layout_marginTop="30dp"
+                android:text="APMC Rates"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Headline"/>
+
+            <TextView
+                android:id="@+id/textview_login_instruction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:text="Agricultural Produce Market Committee"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Menu"/>
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:id="@+id/rl1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-50dp"
+            android:layout_marginBottom="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/state_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="State"
+                style="@style/TextAppearance.Material3.BodyLarge"
+                android:layout_marginRight="10dp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_blue_dark"/>
+
+            <Spinner
+                android:id="@+id/state_dropdown"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/state_view"
+                android:layout_alignParentEnd="true"/>
+
+        </RelativeLayout>
+
+        <!-- Add Commodity -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/commodity_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Commodity"
+                style="@style/TextAppearance.Material3.BodyLarge"
+                android:layout_marginRight="10dp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_blue_dark"/>
+
+            <EditText
+                android:hint=""
+                android:id="@+id/commodity_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/commodity_view"/>
+
+        </RelativeLayout>
+
+        <!-- Add District -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/district_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="District"
+                style="@style/TextAppearance.Material3.BodyLarge"
+                android:layout_marginRight="10dp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_blue_dark"/>
+
+            <EditText
+                android:id="@+id/district_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/district_view"/>
+
+        </RelativeLayout>
+
+        <!-- Add Market -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/market_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Market"
+                style="@style/TextAppearance.Material3.BodyLarge"
+                android:layout_marginRight="10dp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_blue_dark"/>
+
+            <EditText
+                android:id="@+id/market_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/market_view"/>
+
+        </RelativeLayout>
+
+        <!-- Add Date From -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/date_from_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date From"
+                style="@style/TextAppearance.Material3.BodyLarge"
+                android:layout_marginRight="10dp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_blue_dark"/>
+
+            <EditText
+                android:id="@+id/date_from_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/date_from_view"
+                android:hint="DD-MMM-YYYY"/>
+
+        </RelativeLayout>
+
+        <!-- Add Date To -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/date_to_view"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Date To"
+                style="@style/TextAppearance.Material3.BodyLarge"
+                android:layout_marginRight="10dp"
+                android:textStyle="bold"
+                android:textColor="@android:color/holo_blue_dark"/>
+
+            <EditText
+                android:id="@+id/date_to_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toRightOf="@id/date_to_view"
+                android:hint="DD-MMM-YYYY"/>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/checkrates"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Check Rates"
+                android:layout_marginTop="15dp"
+                android:layout_centerHorizontal="true">
+
+            </Button>
+
+        </RelativeLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

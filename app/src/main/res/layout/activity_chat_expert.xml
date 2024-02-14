@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".chatExpert">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:orientation="vertical"
+            android:background="@color/green"
+            >
+            <TextView
+                android:id="@+id/textview_login_head"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:layout_marginTop="30dp"
+                android:text="Ask Query"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Headline">
+            </TextView>
+
+            <TextView
+                android:id="@+id/textview_login_instruction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:text="Expert will connect in 3 hours, after query raised"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Menu">
+            </TextView>
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-50dp"
+            android:layout_marginBottom="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+            <TextView
+                android:id="@+id/sendername1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:textColor="@color/ashgrey"
+                android:text="\@"
+                >
+
+            </TextView>
+            <TextView
+                android:textColor="@color/ashgrey"
+                android:layout_toRightOf="@id/sendername1"
+                android:id="@+id/sendername2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:text=""
+                >
+
+            </TextView>
+
+
+            <EditText
+                android:layout_marginTop="5dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/pTitleEt"
+                android:padding="10dp"
+                android:textSize="18sp"
+                android:layout_below="@+id/sendername1"
+                android:textStyle="bold"
+                android:hint="Enter Subject"
+                android:textAlignment="center"
+                android:singleLine="true"/>
+
+            <RelativeLayout
+                android:paddingBottom="10dp"
+                android:id="@+id/relativeImage"
+                android:layout_below="@id/pTitleEt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="210dp"
+                    android:src="@drawable/expertimage"
+                    android:scaleType="centerCrop"
+                    android:id="@+id/pImageIv"
+                    android:background="@android:color/transparent"
+
+                    />
+
+                <com.google.android.material.floatingactionbutton.FloatingActionButton
+                    android:id="@+id/floatBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_alignParentBottom="true"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_marginBottom="15dp"
+                    android:backgroundTint="#75E6DA"
+                    android:src="@drawable/baseline_add_24" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="80dp"
+                    android:text="Upload the Image By using + | Image will be automatically center cropped"
+                    android:layout_below="@id/pImageIv"
+
+                    android:textColor="@color/ashgrey"/>
+            </RelativeLayout>
+
+            <EditText
+                android:layout_marginTop="10dp"
+                android:layout_below="@id/relativeImage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/pDescriptionEt1"
+                android:padding="5dp"
+                android:hint="Enter the Problem Description "
+                android:inputType="textCapSentences|textMultiLine"
+                android:minHeight="50dp"
+                android:textSize="16sp"
+                android:gravity="start"
+                />
+            <EditText
+                android:layout_marginTop="10dp"
+                android:layout_below="@id/pDescriptionEt1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/pDescriptionEt2"
+                android:padding="5dp"
+                android:hint="Enter your Mobile Number "
+                android:inputType="textCapSentences|textMultiLine"
+                android:minHeight="50dp"
+                android:textSize="16sp"
+                android:gravity="start"
+                />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_below="@+id/pDescriptionEt2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/black"
+                android:layout_centerHorizontal="true"
+                android:text="Raise Request"
+                android:textSize="18sp"
+                android:layout_marginTop="20dp"
+                android:id="@+id/pUploadBtn"
+                android:textColor="@color/white"
+                android:layout_gravity="center"/>
+
+        </RelativeLayout>
+
+
+
+    </LinearLayout>
+</ScrollView>

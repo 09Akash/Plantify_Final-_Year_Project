@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".welfare_schemes">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:orientation="vertical"
+            android:background="@color/green"
+
+            >
+            <TextView
+                android:id="@+id/textview_login_head"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:layout_marginTop="30dp"
+                android:text="Government Scheme"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Headline">
+            </TextView>
+
+            <TextView
+                android:id="@+id/textview_login_instruction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:text="use the links to redirect to official site"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Menu">
+            </TextView>
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-50dp"
+            android:layout_marginBottom="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:paddingBottom="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/line_one_head"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Maharashtra Agriculture Department Website:"/>
+
+                    <TextView
+                        android:id="@+id/link_one"
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="https://krishi.maharashtra.gov.in/"
+                        android:textColor="@color/skybluelink"/>
+
+                    <TextView
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="It offers various services related to agriculture,
+                     such as weather information, soil testing, crop advisories, market prices, and agriculture schemes."/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:paddingBottom="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/line_two_head"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Maharashtra State Seeds Corporation Limited:"/>
+
+                    <TextView
+                        android:id="@+id/link_two"
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="http://www.mahabeej.com/"
+                        android:textColor="@color/skybluelink"/>
+
+                    <TextView
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="It provides information on seed production, processing, marketing, and distribution."/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:paddingBottom="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/line_three_head"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Maharashtra State Agriculture Marketing Board:"/>
+
+                    <TextView
+                        android:id="@+id/link_three"
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="https://www.msamb.com/"
+                        android:textColor="@color/skybluelink"/>
+
+                    <TextView
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="It provides information on market prices, agricultural commodities, and related services."/>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:paddingBottom="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/line_four_head"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Mahadhan:"/>
+
+                    <TextView
+                        android:id="@+id/link_four"
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="https://mahadhan.co.in/"
+                        android:textColor="@color/skybluelink"/>
+
+                    <TextView
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="It provides information on various fertilizers and agri-inputs, their usage, and other related information."/>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:paddingBottom="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/line_five_head"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Kisan Suvidha:"/>
+
+                    <TextView
+                        android:id="@+id/link_five"
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="https://mkisan.gov.in/"
+                        android:textColor="@color/skybluelink"/>
+
+                    <TextView
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Kisan Suvidha is a mobile app designed for farmers by the Government of India. It provides information on crop insurance, market prices, weather information, and other related services."/>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:paddingBottom="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/line_six_head"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Agmarknet:"/>
+
+                    <TextView
+                        android:id="@+id/link_six"
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="http://agmarknet.gov.in/"
+                        android:textColor="@color/skybluelink"/>
+
+                    <TextView
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Agmarknet is a web-based system that provides mandi prices and analysis of agricultural commodities across India. The website offers daily price information of agricultural commodities traded in various mandis of Maharashtra."/>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:paddingBottom="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/line_seven_head"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="India Gov:"/>
+
+                    <TextView
+                        android:id="@+id/link_seven"
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="https://www.india.gov.in/topics/agriculture"
+                        android:textColor="@color/skybluelink"/>
+
+                    <TextView
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="This is the official website of the Government of India, offering information on various topics including agriculture."/>
+
+                </LinearLayout>
+
+
+                <LinearLayout
+                    android:paddingBottom="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/line_eight_head"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ENAM Gov website:"/>
+
+                    <TextView
+                        android:id="@+id/link_eight"
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="https://www.enam.gov.in/web/"
+                        android:textColor="@color/skybluelink"/>
+
+                    <TextView
+                        android:paddingTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="This is the official website of the ENAM Gov, providing information on agricultural marketing."/>
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+
+
+        </RelativeLayout>
+    </LinearLayout>
+
+
+
+</ScrollView>

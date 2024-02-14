@@ -1,0 +1,131 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fertilizer_calculator">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:orientation="vertical"
+            android:background="@color/green">
+
+            <TextView
+                android:id="@+id/textview_login_head"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:layout_marginTop="30dp"
+                android:text="Fertilizer Calculator
+"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Headline"/>
+
+            <TextView
+                android:id="@+id/textview_login_instruction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:text="use the links to redirect to official site"
+                android:textAlignment="center"
+                android:textAppearance="@style/TextAppearance.AppCompat.Menu"/>
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:id="@+id/rlfc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-50dp"
+            android:layout_marginBottom="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:background="@drawable/border"
+            android:padding="15dp">
+
+            <!-- Recommendation from soil test report -->
+            <TextView
+                android:id="@+id/recommendation_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:text="Enter values from Soil Test Report"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_marginBottom="10dp"/>
+
+            <!-- Enter N -->
+            <EditText
+                android:id="@+id/n_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter N (Nitrogen)"
+                android:layout_below="@id/recommendation_label"
+                android:layout_marginTop="10dp"/>
+
+            <!-- Enter P2O5 -->
+            <EditText
+                android:id="@+id/p2o5_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter P2O5 (Phosphorus)"
+                android:layout_below="@id/n_edit_text"
+                android:layout_marginTop="10dp"/>
+
+            <!-- Enter K2O -->
+            <EditText
+                android:id="@+id/k2o_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter K2O (Potassium)"
+                android:layout_below="@id/p2o5_edit_text"
+                android:layout_marginTop="10dp"/>
+
+            <!-- Application pounds per acre -->
+            <EditText
+                android:id="@+id/application_edit_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Application in pounds per acre"
+                android:layout_below="@id/k2o_edit_text"
+                android:layout_marginTop="10dp"/>
+
+            <!-- Calculate area -->
+            <Button
+                android:id="@+id/calculate_area_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calculate Area"
+                android:layout_below="@id/application_edit_text"
+                android:layout_marginTop="15dp"
+                android:layout_centerHorizontal="true"/>
+
+            <!-- Information about usage -->
+            <TextView
+                android:id="@+id/information_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="You can use it to:\n
+Calculate the weight of fertilizer materials to supply the amounts of N, P2O5, K2O, S recommended by a soil test report.\n
+Select recommendations in pounds per acre that are typical of agronomic crop recommendations or in pounds per 1000 square feet that are typical of homeowners reports such as for a home lawn.\n
+Select fertilizer grades different from those given in the recommendation. This is useful when the fertilizer grades in the test report are not available locally.\n
+Calculate the area of a garden or lawn given the dimensions and shape of the area to be fertilized.\n
+Calculate fertilizer costs."
+                android:layout_below="@id/calculate_area_button"
+                android:layout_marginTop="20dp"
+                android:textColor="@android:color/black"
+                android:textSize="14sp"
+                android:lineSpacingExtra="8dp"
+                />
+
+
+
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>
